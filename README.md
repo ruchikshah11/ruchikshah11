@@ -93,7 +93,7 @@ I specialize in **SharePoint solutions**, **.NET/C# development**, and **workflo
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
-- _No recent public activity._
+- ⭐ Starred [Ebazhanov/linkedin-skill-assessments-quizzes](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes)
 <!--END_SECTION:activity-->
 
 <p align="center"><img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:0078D4,100:00B4D8&height=4" alt="" /></p>
