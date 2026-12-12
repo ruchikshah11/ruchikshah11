@@ -93,6 +93,7 @@ I specialize in **SharePoint solutions**, **.NET/C# development**, and **workflo
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
+- ⭐ Starred [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim)
 - ⭐ Starred [Ebazhanov/linkedin-skill-assessments-quizzes](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes)
 <!--END_SECTION:activity-->
 
